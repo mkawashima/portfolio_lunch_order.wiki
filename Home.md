@@ -1,2 +1,2 @@
-http://ik1-134-73775.vs.sakura.ne.jp/users
-http://ik1-134-73775.vs.sakura.ne.jp/admins
+http://133.242.205.29:8000/users
+http://133.242.205.29:8000/admins
